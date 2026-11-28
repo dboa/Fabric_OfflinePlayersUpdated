@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "id": "offlineplayersreworked",
+  "id": "offlineplayers-updated",
   "version": "${version}",
-  "name": "offlinePlayersReworked",
-  "description": "OfflinePlayersReworked aims to create a fake player doing normal player actions. This way people don't need to leave their computer on to 'afk' in the game.",
+  "name": "offlinePlayersUpdated",
+  "description": "OfflinePlayersReworked aims to create a fake player doing normal player actions. This way people don't need to leave their computer on to 'afk' in the game, OfflinePlayersUpdated is a fork that was updated to 26.3",
   "authors": [
-    "MisterFish"
+    "MisterFish", "DBOA"
   ],
   "contact": {
-    "homepage": "https://github.com/lilfish",
-    "sources": "https://github.com/lilfish/Fabric_OfflinePlayersReworked"
+    "homepage": "https://github.com/dboa",
+    "sources": "https://github.com/dboa/Fabric_OfflinePlayersUpdated"
   },
   "license": "CC0-1.0",
-  "icon": "assets/offlineplayersreworked/icon.png",
+  "icon": "assets/offlineplayersreu/icon.png",
   "environment": "*",
   "entrypoints": {
     "server": [
-      "com.offlineplayersreworked.OfflinePlayersReworked"
+      "com.offlineplayersupdated.OfflinePlayersUpdated"
     ]
   },
   "mixins": [
