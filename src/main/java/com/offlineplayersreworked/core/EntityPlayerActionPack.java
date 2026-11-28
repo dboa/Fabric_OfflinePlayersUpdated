@@ -251,7 +251,7 @@ public class EntityPlayerActionPack {
                         if (!action.isContinuous) {
                             player.attack(target);
                             //player.swing(InteractionHand.MAIN_HAND);
-                            player.swing(InteractionHand.MAIN_HAND, SwingAnimation.<NORMAL_CONSTANT>, <boolean>);
+                            player.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, false);
                         }
 
                         if (living != null && living.getHealth() != beforeHealth) {
