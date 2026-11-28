@@ -311,7 +311,7 @@ public class EntityPlayerActionPack {
 
                         }
                         player.resetLastActionTime();
-                        player.swing(InteractionHand.MAIN_HAND);
+                        player.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, false);
                         return blockBroken;
                     }
                 }
