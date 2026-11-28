@@ -31,6 +31,7 @@ import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.TestOnly;
+import net.minecraft.world.item.component.SwingAnimation;
 
 import java.util.EnumMap;
 import java.util.HashMap;
